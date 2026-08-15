@@ -11,7 +11,7 @@
    2.6 [disease-vs-HC ROC analysis using Raw-data-based model)](#ROC-disease-vs-HC-RawdataR)  
    2.7 [One-vs-RestDisease ROC analysis using centile-score-based model)](#ROC-One-vs-RestDisease-QuantDataR)  
    2.8 [One-vs-RestDisease ROC analysis using Raw-data-based model)](#ROC-One-vs-RestDisease-RawDataR)  
-   2.9 [Clinical scores association analysis](#Partial-correlationR)  
+   2.9 [Clinical scores association analysis](#Correlation-analysisR)  
    2.10 [Clinical score prediction](#Clinical-score-predictionR)  
    2.11 [Prognosis risk stratification](#Prognosis-risk-stratificationR)  
 3. [License](#License)
@@ -75,7 +75,7 @@ ROC analysis for disease-vs-HC and One-vs-RestDisease classification tasks.The p
  
 ### 2.9 Clinical scores association analysis
  
-`Partial-correlation.R`
+`Correlation-analysis.R`
 
 Performs partial correlation analysis to evaluate the association between centile scores and clinical metrics, adjusting for age and sex.
 
